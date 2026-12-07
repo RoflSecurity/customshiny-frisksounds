@@ -1,3 +1,4 @@
+
 # Logs
 logs
 *.log
@@ -25,23 +26,23 @@ coverage
 # nyc test coverage
 .nyc_output
 
-# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
+# Grunt intermediate storage
 .grunt
 
-# Bower dependency directory (https://bower.io/)
+# Bower dependency directory
 bower_components
 
 # node-waf configuration
 .lock-wscript
 
-# Compiled binary addons (https://nodejs.org/api/addons.html)
+# Compiled binary addons
 build/Release
 
 # Dependency directories
 node_modules/
 jspm_packages/
 
-# Snowpack dependency directory (https://snowpack.dev/)
+# Snowpack dependency directory
 web_modules/
 
 # TypeScript cache
@@ -70,7 +71,7 @@ web_modules/
 .env.*
 !.env.example
 
-# parcel-bundler cache (https://parceljs.org/)
+# parcel-bundler cache
 .cache
 .parcel-cache
 
@@ -88,23 +89,20 @@ dist
 
 # Gatsby files
 .cache/
-# Comment in the public line in if your project uses Gatsby and not Next.js
-# https://nextjs.org/blog/next-9-1#public-directory-support
-# public
 
-# vuepress build output
+# VuePress build output
 .vuepress/dist
 
-# vuepress v2.x temp directory
+# VuePress v2.x temp directory
 .temp
 
-# Sveltekit cache directory
+# SvelteKit cache
 .svelte-kit/
 
-# vitepress build output
+# VitePress build output
 **/.vitepress/dist
 
-# vitepress cache directory
+# VitePress cache
 **/.vitepress/cache
 
 # Docusaurus cache and generated files
@@ -125,13 +123,13 @@ dist
 # TernJS port file
 .tern-port
 
-# Stores Visual Studio Code versions used for testing Visual Studio Code extensions
+# Visual Studio Code extension testing
 .vscode-test
 
 # pnpm
 .pnpm-store
 
-# yarn v3
+# Yarn v3
 .pnp.*
 .yarn/*
 !.yarn/patches
@@ -148,10 +146,23 @@ vite.config.ts.timestamp-*
 # Astro generated types
 .astro/
 
-# Turbo Repo (https://turborepo.dev/)
+# Turbo Repo
 .turbo
 
-# Nx (https://nx.dev/)
+# Nx cache and generated data
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# ==========================================
+# Custom Shiny & Frisk Sounds
+# ==========================================
+
+# Generated audio cache
+/mod-backend/data/audio-cache/
+
+# Generated mod backups
+/mod-backend/assets/custom/backups/
+
+# Generated mod exports
+/mod-backend/assets/custom/exports/
