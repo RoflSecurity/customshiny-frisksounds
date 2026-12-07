@@ -84,6 +84,9 @@ out
 dist
 .output
 
+# Build output (backend + frontend)
+**/dist/
+
 # NitroJS
 .nitro/
 
