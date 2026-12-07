@@ -1,0 +1,135 @@
+/* nyan */
+
+.nyan-container {
+    position: fixed;
+    top: 120px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    pointer-events: none;
+    z-index: 999;
+    overflow: visible;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.nyan-container.visible {
+    opacity: 1;
+}
+
+.nyan-container.hidden {
+    opacity: 0;
+}
+
+.nyan-container:not(.reverse) {
+    animation: nyan-move 9s linear forwards;
+}
+
+.nyan-container.reverse {
+    animation: nyan-move-reverse 9s linear forwards;
+}
+
+.nyan-cat {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100px;
+    height: auto;
+    display: block;
+    z-index: 2;
+    image-rendering: pixelated;
+}
+
+.nyan-container.reverse .nyan-cat {
+    right: auto;
+    left: 0;
+    transform: scaleX(-1);
+}
+
+.rainbow-trail {
+    position: absolute;
+    top: 32px;
+    right: 25px;
+    width: 100vw;
+    height: 35px;
+    background: repeating-linear-gradient(
+        to bottom,
+        #ff0000 0 5px,
+        #ff8c00 5px 10px,
+        #ffff00 10px 15px,
+        #00ff00 15px 20px,
+        #00bfff 20px 25px,
+        #8a2be2 25px 30px
+    );
+    opacity: 0.85;
+    transform: rotate(-3deg);
+    transform-origin: right center;
+    z-index: 1;
+    clip-path: polygon(
+        0 45%,
+        100% 0,
+        100% 100%,
+        0 55%
+    );
+    -webkit-mask-image: linear-gradient(
+        to left,
+        black 0%,
+        rgba(0, 0, 0, 0.8) 40%,
+        rgba(0, 0, 0, 0.35) 75%,
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to left,
+        black 0%,
+        rgba(0, 0, 0, 0.8) 40%,
+        rgba(0, 0, 0, 0.35) 75%,
+        transparent 100%
+    );
+}
+
+.nyan-container.reverse .rainbow-trail {
+    right: auto;
+    left: 25px;
+    transform: rotate(-3deg);
+    transform-origin: left center;
+    clip-path: polygon(
+        0 0,
+        100% 45%,
+        100% 55%,
+        0 100%
+    );
+    -webkit-mask-image: linear-gradient(
+        to right,
+        black 0%,
+        rgba(0, 0, 0, 0.8) 40%,
+        rgba(0, 0, 0, 0.35) 75%,
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to right,
+        black 0%,
+        rgba(0, 0, 0, 0.8) 40%,
+        rgba(0, 0, 0, 0.35) 75%,
+        transparent 100%
+    );
+}
+
+@keyframes nyan-move {
+    from {
+        transform: translateX(-100vw);
+    }
+
+    to {
+        transform: translateX(100vw);
+    }
+}
+
+@keyframes nyan-move-reverse {
+    from {
+        transform: translateX(100vw);
+    }
+
+    to {
+        transform: translateX(-100vw);
+    }
+}
