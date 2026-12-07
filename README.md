@@ -1,5 +1,7 @@
 # Custom Shiny & Frisk Sounds
 
+[![Live Version](https://img.shields.io/badge/LIVE-VERSION_ON_PRODUCTION-brightgreen?style=for-the-badge)](https://ez.truc-bidule.fr/)
+
 Custom Shiny & Frisk Sounds is an open-source PokeMMO mod generator. It provides a web interface for creating `.mod` files with customized sounds for Shiny particles, Frisk and abilities.
 
 <img width="529" height="900" alt="image" src="https://github.com/user-attachments/assets/89268e1f-049e-485e-bffe-9f48681ab451" />
